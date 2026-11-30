@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.1
+
+- Tylesser settings window: drag its bottom right corner to make it bigger, and each addon in its list shows its icon.
+
 ## 1.5.0
 
 - **Mounts and pets** get the green **Known** mark too when you already have them, and the **Unknown recipes** check box is now **Unknown**: it shows recipes you haven't learned and mounts and pets you don't have yet.
