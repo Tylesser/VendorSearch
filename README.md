@@ -20,6 +20,7 @@ A World of Warcraft addon that adds a **search box to the vendor window**. Type 
 - With an empty search box and the check boxes off, the vendor shows its items exactly as without the addon (only the small counts and Known marks are added).
 - The search is cleared when you close the vendor. The box hides on the Buyback tab.
 - **Alt-drag** the search box to move it; the position is saved.
+- **Bigger or smaller**: hold Alt and drag a corner of the Buy window to change its size; Alt + right-click a corner gives it its normal size back.
 
 ## Usage
 

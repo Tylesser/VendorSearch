@@ -201,6 +201,9 @@ local function Create()
   frame:SetScript("OnHide", function()
     current = nil
   end)
+  -- Alt + drag a corner: bigger or smaller (Tylesser.lua; after the OnHide script above, which SetScript would drop
+  -- the hook of); still placed over the vendor window at each opening
+  ns.T.Scalable(frame, "buy", VendorSearchDB and VendorSearchDB.panelScale)
 end
 
 -- Opens the window for the vendor item `index` (Alt-click on its button). Items that can't be bought in

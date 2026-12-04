@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.0
+
+- Hold **Alt** and drag a corner of the Buy window to make it bigger or smaller. Alt + right-click a corner gives it its normal size back; each window keeps its size.
+
 ## 1.5.2
 
 - Tylesser settings window: each addon's row in the list shows only its icon (hover it for the name); sub-pages keep their names.

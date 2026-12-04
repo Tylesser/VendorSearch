@@ -52,6 +52,7 @@ local handlers = {
       return
     end
     VendorSearchDB = VendorSearchDB or {}
+    VendorSearchDB.panelScale = VendorSearchDB.panelScale or {} -- the Buy window's Alt + drag scale (T.Scalable)
     for key, value in pairs(ns.defaults) do
       if VendorSearchDB[key] == nil then
         VendorSearchDB[key] = value
