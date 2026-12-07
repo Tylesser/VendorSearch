@@ -203,7 +203,7 @@ local function Create()
   end)
   -- Alt + drag a corner: bigger or smaller (Tylesser.lua; after the OnHide script above, which SetScript would drop
   -- the hook of); still placed over the vendor window at each opening
-  ns.T.Scalable(frame, "buy", VendorSearchDB and VendorSearchDB.panelScale)
+  ns.T.Scalable(frame, "buy", VendorSearchDB and VendorSearchDB.panelScale, { gamepad = "popup" })
 end
 
 -- Opens the window for the vendor item `index` (Alt-click on its button). Items that can't be bought in
