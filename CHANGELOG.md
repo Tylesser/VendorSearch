@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.2
+
+- Marked as up to date for retail 12.1.7 and Titan Classic 3.80.2.
+
 ## 1.8.1
 
 - The Tylesser settings window lists the addons in one column, each with its icon and name.

@@ -1,4 +1,4 @@
-## Interface: 16001, 11508, 11509, 20506, 38000, 50504, 120100, 120105
+## Interface: 16001, 11508, 11509, 20506, 38000, 38002, 50504, 120100, 120105, 120107
 ## Title: Tylesser - Vendor Search
 ## Notes: Adds a search box to the vendor window that filters its items by name, type or equipment slot.
 ## Author: Tylesser
