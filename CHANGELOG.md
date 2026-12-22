@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.3
+
+- Shared window code updated (no visible change in Vendor Search).
+
 ## 1.8.2
 
 - Marked as up to date for retail 12.1.7 and Titan Classic 3.80.2.
