@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.0
+
+- Gear whose appearance you already have is marked Known, and the Unknown check box now also keeps gear whose look you
+  haven't collected yet (WoW Forever, Wrath, Mists and Retail).
+- Retail: the same for toys and housing decor. Decor you have is marked Owned.
+
 ## 1.8.3
 
 - Shared window code updated (no visible change in Vendor Search).

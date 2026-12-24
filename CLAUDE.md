@@ -16,7 +16,11 @@ Shared conventions, release steps and the game client are in the workspace file 
   15/2, 17 or by item ID in the journals; `ns.IsKnownItem`: `C_MountJournal.GetMountFromItem` +
   `GetMountInfoByID` 11th return isCollected, `C_PetJournal.GetPetInfoByItemID` 13th return speciesID +
   `GetNumCollectedInfo`, the tooltip's `ITEM_SPELL_KNOWN` when a journal can't tell; Forever has both journals,
-  2026-11-28; toys are left out: Forever's C_ToyBox has no GetToyInfo and toys are used as items), the filter
+  2026-11-28; Forever's C_ToyBox has no GetToyInfo, so toys only answer on Retail), appearances, toys and decor
+  (2026-12-24: kinds "appearance" / "toy" / "decor"; `ns.HasWardrobe` = Forever or interface >= 30000 with
+  C_TransmogCollection, since Era and TBC have the functions without a wardrobe; known = this source or any of
+  `GetAllAppearanceSources`; gear nobody on the account can collect has no kind; decor = `C_Item.IsDecorItem` +
+  `C_HousingCatalog.GetCatalogEntryInfoByItem` stored + redeemable + placed; nil answers aren't cached), the filter
   combination `ns.ItemPasses` (words AND "Unknown" AND "Usable", the merchant API's isUsable, AND "Can afford":
   `ns.CanAfford` = not sold out and `CanAffordMerchantItem`, else `ns.CostsCovered` from GetMoney /
   GetMerchantItemCostItem), the bag count text `ns.BagCountText` (`GetItemCount(link, true)`, bags + bank) and buying

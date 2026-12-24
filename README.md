@@ -10,7 +10,7 @@ A World of Warcraft addon that adds a **search box to the vendor window**. Type 
 - **Filters the vendor's own item grid**, across all pages. The page count updates to the matching items ("Page 1 of 2").
 - Matching items work exactly like normal: **right-click to buy**, tooltips, Shift-click to link, Ctrl-click to preview, drag to your bags. Items that cost tokens or currency still show Blizzard's confirmation.
 - Shows how many items match, or "No items match your search."
-- **Unknown** check box: show only recipes you haven't learned yet, and mounts and pets you don't have yet. Recipes you already know, and mounts and pets you already have, get a small green **Known** mark. Mounts and pets are looked up in your mount and pet journals by item ID; on game versions without them the item's "Already known" line decides.
+- **Unknown** check box: show only recipes you haven't learned yet, mounts and pets you don't have yet, and gear whose appearance you haven't collected (WoW Forever, Wrath, Mists and Retail). On Retail it also covers toys and housing decor. What you already have gets a small green **Known** mark (**Owned** on decor). Gear counts as known when you have its look from any item. Mounts and pets are looked up in your mount and pet journals by item ID; on game versions without them the item's "Already known" line decides.
 - **Usable** check box: show only items your character can use.
 - **Can afford** check box: show only items you can buy right now: you have the gold and the items or currency they cost, and the vendor hasn't sold out.
 - All three combine with the search words (an item must match all of them), work in Fade mode too, and reset when you close the vendor.
